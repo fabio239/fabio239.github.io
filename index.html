@@ -1,10 +1,13 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Portafolio de Fabio Leonardo Castellon Rocha: proyectos de desarrollo web publicados en GitHub.">
 <title>Fabio Leonardo Castellon Rocha · Portafolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
 <style>
 :root{color-scheme:dark;--bg:#101216;--panel:#191c22;--ink:#f4f5f9;--muted:#b7bdc9;--line:#343943;--accent:#c7f86a;font:16px/1.6 system-ui,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink)}a{color:inherit;text-underline-offset:.25em}a:hover{color:var(--accent)}:focus-visible{outline:2px solid var(--accent);outline-offset:5px}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}header{border-bottom:1px solid var(--line)}nav,footer .wrap{display:flex;justify-content:space-between;gap:1rem;align-items:center;flex-wrap:wrap;padding-block:1.2rem}nav div{display:flex;gap:clamp(.8rem,3vw,2rem)}nav a{text-decoration:none}.brand{font-weight:800}.hero{display:grid;grid-template-columns:1fr 240px;align-items:center;gap:3rem;padding-block:clamp(4rem,10vw,8rem);border-bottom:1px solid var(--line)}.kicker,.tag{font: .875rem/1.4 ui-monospace,monospace;color:var(--accent)}h1,h2,h3,p{margin:0}h1{font-size:clamp(2.1rem,5.5vw,4.8rem);line-height:.94;letter-spacing:-.075em;margin:.75rem 0 1.4rem}h2{font-size:clamp(1.8rem,4.4vw,3rem);line-height:1.1;letter-spacing:-.045em}h3{font-size:1.45rem;line-height:1.2}p{color:var(--muted);max-width:58ch}.portrait{background:var(--panel);border:1px solid var(--line);padding:12px;border-radius:18px}.portrait img{display:block;width:100%;height:auto;border-radius:10px}.portrait a{display:block;margin:.6rem .25rem 0;color:var(--muted)}.actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.7rem}.button{display:inline-block;text-decoration:none;font-weight:700;border:1px solid var(--line);padding:.65rem 1rem;border-radius:8px}.primary{background:var(--accent);color:var(--bg);border-color:var(--accent)}.primary:hover{background:#defca7;color:var(--bg)}section{padding-block:3.5rem}.heading{margin-bottom:1.5rem}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.card{border:1px solid var(--line);border-top:3px solid var(--accent);background:var(--panel);border-radius:12px;padding:1.4rem;display:flex;flex-direction:column;gap:.8rem}.card a{margin-top:auto;align-self:flex-start}.skills{border-block:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}.chips{display:flex;gap:.6rem;flex-wrap:wrap;list-style:none;margin:0;padding:0;align-content:center}.chips li{border:1px solid var(--line);border-radius:99px;padding:.35rem .8rem}.archive{margin-top:1.5rem;border-top:1px solid var(--line);padding-top:1rem}summary{cursor:pointer}.archive ul{columns:2;padding-left:1.25rem}.archive li{padding-block:.25rem;overflow-wrap:anywhere}footer{border-top:1px solid var(--line)}@media(max-width:720px){.hero{grid-template-columns:1fr;gap:2rem}.portrait{width:170px}.grid,.skills{grid-template-columns:1fr}.archive ul{columns:1}}@media print{:root{color-scheme:light;--bg:white;--ink:#111;--muted:#333;--line:#bbb;--panel:white;--accent:#385800}header,.actions,.archive{display:none}.hero,section{padding-block:1rem}.portrait{width:100px}.hero{grid-template-columns:1fr auto}h1{font-size:40pt}.card{break-inside:avoid}.wrap{width:100%}}
@@ -27,6 +30,33 @@ header{background:var(--bg)}
 .contact h2{margin-bottom:.65rem}
 @media(max-width:720px){.hero,.contact{grid-template-columns:1fr}.portrait{justify-self:start;margin-inline-end:0}}
 @media print{:root{--bg:white;--panel:white;--ink:#111;--muted:#333;--line:#bbb;--accent:#145d52}body{background:white}.portrait{margin-inline-end:0}.portrait img{width:76px}.hero{grid-template-columns:1fr auto}}
+@media screen {
+  :root {
+    font-family: "Inter", system-ui, sans-serif;
+    --bg: #0e1725;
+    --panel: #172336;
+    --line: #33445a;
+    --accent: #9be8dc;
+  }
+  .wrap { width: min(1080px, calc(100% - 40px)); }
+  nav a { font-size: .9rem; }
+  nav div { flex-wrap: wrap; }
+  .hero { padding-block: clamp(3rem, 8vw, 6.25rem); }
+  h1 { font-size: clamp(1.85rem, 5vw, 4rem); line-height: 1.05; letter-spacing: -.062em; }
+  h2 { font-size: clamp(1.65rem, 3.5vw, 2.65rem); letter-spacing: -.045em; }
+  h3 { font-size: 1.25rem; letter-spacing: -.025em; }
+  .kicker, .tag { font-family: inherit; font-weight: 600; }
+  .hero p { font-size: 1rem; }
+  .card { padding: clamp(1.15rem, 2.2vw, 1.6rem); }
+  .card p { line-height: 1.65; }
+  .card a { font-size: .92rem; font-weight: 600; }
+  .archive { padding: 1rem 1.15rem; border: 1px solid var(--line); border-radius: 12px; }
+  .archive summary { font-weight: 600; }
+  .archive li a { color: var(--muted); }
+  .archive li a:hover { color: var(--accent); }
+  .contact { margin-block: 2rem; padding: clamp(1.25rem, 4vw, 2rem); background: var(--panel); border: 1px solid var(--line); border-radius: 14px; }
+  .contact li, .contact .button { max-width: 100%; }
+}
 </style>
 </head>
 <body>
@@ -73,6 +103,7 @@ header{background:var(--bg)}
 <footer><div class="wrap"><span>Fabio Leonardo Castellon Rocha</span></div></footer>
 </body>
 </html>
+
 
 
 
