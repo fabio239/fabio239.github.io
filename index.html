@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -7,71 +7,116 @@
 <title>Fabio Leonardo Castellon Rocha · Portafolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap">
 <style>
-:root{color-scheme:dark;--bg:#101216;--panel:#191c22;--ink:#f4f5f9;--muted:#b7bdc9;--line:#343943;--accent:#c7f86a;font:16px/1.6 system-ui,sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink)}a{color:inherit;text-underline-offset:.25em}a:hover{color:var(--accent)}:focus-visible{outline:2px solid var(--accent);outline-offset:5px}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}header{border-bottom:1px solid var(--line)}nav,footer .wrap{display:flex;justify-content:space-between;gap:1rem;align-items:center;flex-wrap:wrap;padding-block:1.2rem}nav div{display:flex;gap:clamp(.8rem,3vw,2rem)}nav a{text-decoration:none}.brand{font-weight:800}.hero{display:grid;grid-template-columns:1fr 240px;align-items:center;gap:3rem;padding-block:clamp(4rem,10vw,8rem);border-bottom:1px solid var(--line)}.kicker,.tag{font: .875rem/1.4 ui-monospace,monospace;color:var(--accent)}h1,h2,h3,p{margin:0}h1{font-size:clamp(2.1rem,5.5vw,4.8rem);line-height:.94;letter-spacing:-.075em;margin:.75rem 0 1.4rem}h2{font-size:clamp(1.8rem,4.4vw,3rem);line-height:1.1;letter-spacing:-.045em}h3{font-size:1.45rem;line-height:1.2}p{color:var(--muted);max-width:58ch}.portrait{background:var(--panel);border:1px solid var(--line);padding:12px;border-radius:18px}.portrait img{display:block;width:100%;height:auto;border-radius:10px}.portrait a{display:block;margin:.6rem .25rem 0;color:var(--muted)}.actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.7rem}.button{display:inline-block;text-decoration:none;font-weight:700;border:1px solid var(--line);padding:.65rem 1rem;border-radius:8px}.primary{background:var(--accent);color:var(--bg);border-color:var(--accent)}.primary:hover{background:#defca7;color:var(--bg)}section{padding-block:3.5rem}.heading{margin-bottom:1.5rem}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.card{border:1px solid var(--line);border-top:3px solid var(--accent);background:var(--panel);border-radius:12px;padding:1.4rem;display:flex;flex-direction:column;gap:.8rem}.card a{margin-top:auto;align-self:flex-start}.skills{border-block:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}.chips{display:flex;gap:.6rem;flex-wrap:wrap;list-style:none;margin:0;padding:0;align-content:center}.chips li{border:1px solid var(--line);border-radius:99px;padding:.35rem .8rem}.archive{margin-top:1.5rem;border-top:1px solid var(--line);padding-top:1rem}summary{cursor:pointer}.archive ul{columns:2;padding-left:1.25rem}.archive li{padding-block:.25rem;overflow-wrap:anywhere}footer{border-top:1px solid var(--line)}@media(max-width:720px){.hero{grid-template-columns:1fr;gap:2rem}.portrait{width:170px}.grid,.skills{grid-template-columns:1fr}.archive ul{columns:1}}@media print{:root{color-scheme:light;--bg:white;--ink:#111;--muted:#333;--line:#bbb;--panel:white;--accent:#385800}header,.actions,.archive{display:none}.hero,section{padding-block:1rem}.portrait{width:100px}.hero{grid-template-columns:1fr auto}h1{font-size:40pt}.card{break-inside:avoid}.wrap{width:100%}}
-/* Visual hierarchy and contact */
-:root{--bg:#10151e;--panel:#18212e;--ink:#f4f7fb;--muted:#bac6d6;--line:#354356;--accent:#8ee3d0}
-body{background:radial-gradient(ellipse at 90% 0%,#1d3441,transparent 42rem),var(--bg)}
-header{background:var(--bg)}
-.hero{grid-template-columns:minmax(0,1fr) auto}
-.hero p{font-size:1.05rem}
-.portrait{display:flex;flex-direction:column;align-items:center;gap:.65rem;justify-self:end;margin-inline-end:clamp(0px,4vw,56px);padding:0;background:none;border:0}
-.portrait img{width:clamp(104px,14vw,152px);border:3px solid var(--line);border-radius:50%}
-.portrait a{margin:0;font-size:.875rem;text-decoration:none}
-.portrait a:hover{text-decoration:underline}
-.github-link{font-size:.875rem;color:var(--muted)}
-.portrait img{aspect-ratio:1;object-fit:cover}
-.card{border-top-width:1px;border-radius:14px}
-.card:hover{border-color:var(--accent)}
-.contact{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:1.5rem}
-.contact ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.75rem;overflow-wrap:anywhere}
-.contact h2{margin-bottom:.65rem}
-@media(max-width:720px){.hero,.contact{grid-template-columns:1fr}.portrait{justify-self:start;margin-inline-end:0}}
-@media print{:root{--bg:white;--panel:white;--ink:#111;--muted:#333;--line:#bbb;--accent:#145d52}body{background:white}.portrait{margin-inline-end:0}.portrait img{width:76px}.hero{grid-template-columns:1fr auto}}
-@media screen {
-  :root {
-    font-family: "Inter", system-ui, sans-serif;
-    --bg: #0e1725;
-    --panel: #172336;
-    --line: #33445a;
-    --accent: #9be8dc;
-  }
-  .wrap { width: min(1080px, calc(100% - 40px)); }
-  nav a { font-size: .9rem; }
-  nav div { flex-wrap: wrap; }
-  .hero { padding-block: clamp(3rem, 8vw, 6.25rem); }
-  h1 { font-size: clamp(1.85rem, 5vw, 4rem); line-height: 1.05; letter-spacing: -.062em; }
-  h2 { font-size: clamp(1.65rem, 3.5vw, 2.65rem); letter-spacing: -.045em; }
-  h3 { font-size: 1.25rem; letter-spacing: -.025em; }
-  .kicker, .tag { font-family: inherit; font-weight: 600; }
-  .hero p { font-size: 1rem; }
-  .card { padding: clamp(1.15rem, 2.2vw, 1.6rem); }
-  .card p { line-height: 1.65; }
-  .card a { font-size: .92rem; font-weight: 600; }
-  .archive { padding: 1rem 1.15rem; border: 1px solid var(--line); border-radius: 12px; }
-  .archive summary { font-weight: 600; }
-  .archive li a { color: var(--muted); }
-  .archive li a:hover { color: var(--accent); }
-  .contact { margin-block: 2rem; padding: clamp(1.25rem, 4vw, 2rem); background: var(--panel); border: 1px solid var(--line); border-radius: 14px; }
-  .contact li, .contact .button { max-width: 100%; }
+:root{--paper:#f7f6ef;--ink:#17261d;--muted:#505e54;--rule:#d5d9cf;--green:#1c392d;--lime:#e1fa9e;font:16px/1.65 Inter,system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink)}
+a{color:inherit;text-underline-offset:.25em}
+:focus-visible{outline:3px solid #658748;outline-offset:4px}
+.wrap{width:min(1180px,calc(100% - 48px));margin:auto}
+header,footer{border-block-end:1px solid var(--rule)}
+nav,nav div,footer .wrap{display:flex;gap:clamp(.7rem,3vw,2rem);flex-wrap:wrap;align-items:center}
+nav,footer .wrap{justify-content:space-between;padding-block:1.1rem}
+nav a{font-weight:650;font-size:.88rem;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.brand{display:inline-flex;align-items:center;gap:.75rem}
+.brand span{display:grid;place-items:center;width:2.35rem;aspect-ratio:1;background:var(--green);color:var(--lime);border-radius:50%;font-size:.72rem}
+section{padding-block:clamp(3rem,8vw,7rem)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(190px,.46fr);align-items:center;gap:clamp(1.5rem,5vw,5rem);border-bottom:1px solid var(--rule)}
+h1,h2,h3,p,figure{margin:0}
+h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:.96;letter-spacing:-.045em}
+h1{font-size:clamp(3.15rem,8.1vw,8.6rem);margin:1rem 0 1.35rem}
+h1 em{color:#476443;font-weight:inherit}
+h2{font-size:clamp(2.8rem,6vw,5.7rem)}
+h3{font-size:1.25rem;line-height:1.2;letter-spacing:-.035em}
+p{color:var(--muted);max-width:53ch}
+.kicker,.tag{font-size:.7rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+.kicker::before{content:"";display:inline-block;width:8px;height:8px;margin-right:.6rem;border-radius:50%;background:#66854c}
+.portrait{padding:.6rem;background:var(--green);color:white;border-radius:48% 48% 1rem 1rem / 38% 38% 1rem 1rem}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:4/4.6;object-fit:cover;border-radius:inherit;background:#b9c8ac}
+.portrait figcaption{display:flex;justify-content:space-between;padding:.6rem .45rem .25rem;font-size:.82rem}
+.actions,.chips,.contact ul{display:flex;flex-wrap:wrap;gap:.65rem}
+.actions{margin-top:1.6rem}
+.button{display:inline-block;border:1px solid var(--rule);border-radius:999px;padding:.7rem 1.1rem;background:transparent;color:inherit;font:650 .87rem/1.45 Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer;overflow-wrap:anywhere;max-width:100%}
+.button:hover{border-color:currentColor}
+.primary{background:var(--green);color:white;border-color:var(--green)}
+.primary:hover{background:#315440}
+.heading{margin-bottom:1.7rem}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.card{display:flex;flex-direction:column;border:1px solid var(--rule);border-radius:1rem;background:#fffefa;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 12px 30px #19362a18}
+.cover{display:grid;place-items:center;aspect-ratio:1.75;background:#264438 repeating-linear-gradient(135deg,transparent 0 14px,#ffffff12 14px 15px);color:#e6ffa1}
+.cover span{display:grid;place-items:center;width:40%;aspect-ratio:1.35;border:1px solid currentColor;border-radius:.65rem;font:clamp(2rem,5vw,4rem)/1 "Instrument Serif",Georgia,serif;transform:rotate(-8deg)}
+.card:nth-child(2) .cover{background:#e1ecb7 radial-gradient(#37542c32 1px,transparent 1px) 0 0/12px 12px;color:#30452a}
+.card:nth-child(2) .cover span{transform:rotate(8deg)}
+.card:nth-child(3) .cover{background:#efdbce repeating-radial-gradient(ellipse at 80% 35%,transparent 0 14px,#77302622 15px 16px);color:#6d3329}
+.card-body{display:flex;flex:1;flex-direction:column;gap:.65rem;padding:clamp(1rem,2vw,1.5rem)}
+.card p{font-size:.91rem}
+.card a{align-self:start;margin-top:auto;padding-top:.65rem;font-size:.88rem;font-weight:700}
+.archive{margin-top:1rem;padding:.85rem 1.15rem;border:1px solid var(--rule);border-radius:.8rem}
+summary{cursor:pointer;font-weight:650}
+.archive ul{columns:2;padding-left:1.25rem;overflow-wrap:anywhere}
+.skills,.contact{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:1.5rem}
+.skills{border-top:1px solid var(--rule)}
+.chips,.contact ul{list-style:none;padding:0;margin:0;align-items:center}
+.chips li{border:1px solid var(--rule);border-radius:999px;padding:.4rem 1rem;font-size:.9rem}
+.contact{margin-bottom:2rem;padding:clamp(1.5rem,6vw,5rem);border-radius:1.2rem;background:var(--green);color:white}
+.contact h2{color:var(--lime);margin-bottom:.8rem}
+.contact p{color:#e1eadf}
+.contact li{max-width:100%}
+.contact li:first-child .button{background:var(--lime);color:var(--green);border-color:var(--lime)}
+.contact :focus-visible{outline-color:var(--lime)}
+.github-link,footer{font-size:.85rem}
+footer{border-block:1px solid var(--rule) 0;color:var(--muted)}
+@media(max-width:760px){
+  .grid,.skills,.contact{grid-template-columns:1fr}
+  .cover{aspect-ratio:2.1}
+  .cover span{width:27%;font-size:2.6rem}
+}
+@media(max-width:580px){
+  .wrap{width:calc(100% - 32px)}
+  .hero{grid-template-columns:1fr}
+  h1{font-size:clamp(2.65rem,11.9vw,4.8rem)}
+  .portrait{width:min(72%,225px)}
+  .archive ul{columns:1}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .card{transition:none}
+  .card:hover,.card:focus-within{transform:none}
+}
+@media print{
+  :root{--paper:white;--ink:#111;--muted:#333}
+  header,.actions,.cover,.archive,footer a{display:none}
+  .wrap{width:100%}
+  .hero{grid-template-columns:1fr 95px}
+  .portrait{width:95px;background:white;color:#111}
+  section,.contact{padding:1rem 0}
+  h1{font-size:40pt}
+  h2{font-size:27pt}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .card,.contact{break-inside:avoid}
+  .card{background:white}
+  .contact{background:white;color:#111}
+  .contact h2,.contact p{color:#111}
 }
 </style>
 </head>
 <body>
-<header><nav class="wrap" aria-label="Navegación principal"><a class="brand" href="#inicio">Fabio Leonardo Castellon Rocha</a><div><a href="#proyectos">Proyectos</a><a href="#tecnologias">Tecnologías</a><a href="#contacto">Contacto</a></div></nav></header>
+<header><nav class="wrap" aria-label="Navegación principal"><a class="brand" href="#inicio"><span aria-hidden="true">FC</span> Fabio Castellon</a><div><a href="#proyectos">Proyectos</a><a href="#tecnologias">Tecnologías</a><a href="#contacto">Contacto</a></div></nav></header>
 <main class="wrap" id="inicio">
 <section class="hero" aria-labelledby="nombre">
-<div><span class="kicker">Desarrollo web · Santa Cruz, Bolivia</span><h1 id="nombre">Fabio Leonardo<br>Castellon Rocha</h1><p>Desarrollo proyectos web con JavaScript y PHP. En este portafolio comparto trabajos que van desde interfaces interactivas hasta aplicaciones estructuradas con Laravel.</p><div class="actions"><a class="button primary" href="#proyectos">Ver proyectos</a><button class="button" type="button" onclick="window.print()" style="background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer">Imprimir portafolio</button></div></div>
-<div class="portrait"><img src="https://avatars.githubusercontent.com/u/202718351?v=4&amp;s=460" width="460" height="460" alt="Avatar de Fabio en GitHub"><a href="https://github.com/fabio239">@fabio239</a></div>
+<div><span class="kicker">Desarrollo web · Santa Cruz, Bolivia</span><h1 id="nombre">Fabio Leonardo<br><em>Castellon Rocha</em></h1><p>Desarrollo proyectos web con JavaScript y PHP. En este portafolio comparto trabajos que van desde interfaces interactivas hasta aplicaciones estructuradas con Laravel.</p><div class="actions"><a class="button primary" href="#proyectos">Ver proyectos <span aria-hidden="true">↓</span></a><button class="button" type="button" onclick="window.print()">Imprimir portafolio</button></div></div>
+<figure class="portrait"><img src="https://avatars.githubusercontent.com/u/202718351?v=4&amp;s=460" width="460" height="460" alt="Avatar de Fabio en GitHub"><figcaption><a href="https://github.com/fabio239">@fabio239</a><span aria-hidden="true">↗</span></figcaption></figure>
 </section>
 <section id="proyectos" aria-labelledby="proyectos-titulo">
 <h2 class="heading" id="proyectos-titulo">Proyectos destacados</h2>
 <div class="grid">
-<article class="card"><span class="tag">HTML · CSS · JavaScript</span><h3>Minijuego web</h3><p>Actividad de clase que combina la estructura HTML, los estilos CSS y la lógica del juego en JavaScript.</p><a href="https://github.com/fabio239/Actividad-en-clases-mini-juego" aria-label="Ver código del minijuego web">Ver repositorio</a></article>
-<article class="card"><span class="tag">JavaScript · ES6</span><h3>Ejercicios de JavaScript</h3><p>Prácticas de Desarrollo Web II con ejercicios de ES6 y documentación de la actividad.</p><a href="https://github.com/fabio239/dw2-castellon-fabio" aria-label="Ver código de los ejercicios de JavaScript">Ver repositorio</a></article>
-<article class="card"><span class="tag">PHP · Laravel</span><h3>Práctica con Laravel</h3><p>Proyecto de práctica que reúne rutas, recursos, configuración de base de datos y pruebas en la estructura de Laravel.</p><a href="https://github.com/fabio239/practica" aria-label="Ver código de la práctica con Laravel">Ver repositorio</a></article>
+<article class="card"><div class="cover" aria-hidden="true"><span>PLAY</span></div><div class="card-body"><span class="tag">HTML · CSS · JavaScript</span><h3>Minijuego web</h3><p>Actividad de clase que combina la estructura HTML, los estilos CSS y la lógica del juego en JavaScript.</p><a href="https://github.com/fabio239/Actividad-en-clases-mini-juego" aria-label="Ver código del minijuego web">Ver repositorio <span aria-hidden="true">↗</span></a></div></article>
+<article class="card"><div class="cover" aria-hidden="true"><span>JS</span></div><div class="card-body"><span class="tag">JavaScript · ES6</span><h3>Ejercicios de JavaScript</h3><p>Prácticas de Desarrollo Web II con ejercicios de ES6 y documentación de la actividad.</p><a href="https://github.com/fabio239/dw2-castellon-fabio" aria-label="Ver código de los ejercicios de JavaScript">Ver repositorio <span aria-hidden="true">↗</span></a></div></article>
+<article class="card"><div class="cover" aria-hidden="true"><span>PHP</span></div><div class="card-body"><span class="tag">PHP · Laravel</span><h3>Práctica con Laravel</h3><p>Proyecto de práctica que reúne rutas, recursos, configuración de base de datos y pruebas en la estructura de Laravel.</p><a href="https://github.com/fabio239/practica" aria-label="Ver código de la práctica con Laravel">Ver repositorio <span aria-hidden="true">↗</span></a></div></article>
 </div>
 <details class="archive"><summary>Otros repositorios públicos</summary><ul>
 <li><a href="https://github.com/fabio239/Clase0.3">Clase0.3</a></li>
@@ -100,12 +145,6 @@ header{background:var(--bg)}
   </ul>
 </section>
 </main>
-<footer><div class="wrap"><span>Fabio Leonardo Castellon Rocha</span></div></footer>
+<footer><div class="wrap"><span>Fabio Leonardo Castellon Rocha</span><a href="#inicio">Volver al inicio ↑</a></div></footer>
 </body>
 </html>
-
-
-
-
-
-
